@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+wallets.vault
+wallets.pub.json
+*_plain.json
+_*.log
+.DS_Store
