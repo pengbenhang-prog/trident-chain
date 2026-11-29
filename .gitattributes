@@ -1,0 +1,4 @@
+# Keep the publish pack byte-exact: no CRLF/LF normalization, no ident substitution.
+publish/** -text
+*.md text=auto
+*.py text=auto
