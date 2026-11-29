@@ -8,10 +8,10 @@ deployed, minted or sold. No private key or funds were used.
 
 1. **Bitcoin timestamp (OpenTimestamps).** The SHA-256 of
    `proofs/PUBLISH_STATEMENT.txt` was submitted to three public OTS calendar
-   servers. Status: `calendar_pending` — accepted and aggregated, awaiting the
+   servers. Status: `calendar_pending` — accepted by all three, awaiting the
    next Bitcoin block. See `proofs/ots_status.json`.
 2. **This repository.** Code, whitepapers, anchor payloads and the gallery are public.
-3. **A hosted gallery** (web3-style presentation page, self-contained, no external assets).
+3. **A hosted gallery** — a self-contained web3-style page (inline SVG, no external assets).
 
 ## What is provided but NOT submitted
 
@@ -36,26 +36,33 @@ python trd_ots.py upgrade        # after next BTC block
 ## Deployment status (2026-11-29)
 
 - **Public gallery (LIVE):** `https://trident-genesis-gallery.app.workbuddy.host/?sharecode=JMYOQC7ZPJ`
-  A self-contained, web3-style presentation page (inline SVG, no external assets).
 - **Publishing pack on the same host:** `/publish/` mirrors this directory.
-  The `dist/` folder is served as `/publish/bundle/` because the hosting
-  deployer excludes directories named `dist` as build output. Paths written
-  inside `manifest.json` and `PUBLISH_STATEMENT.txt` still say `dist/` — those
-  describe the local / GitHub layout, not the hosted copy.
-- **GitHub: pushed.** Correction to an earlier note in this file: the earlier
-  `403 Resource not accessible by integration` came from a local gateway token
-  path, not from the account. The bound GitHub connector does write — the same
-  credentials created a new repository and committed files in this session.
-  This pack is now committed under `publish/` in `pengbenhang-prog/trident-chain`
-  (branch `main`): `anchor.json`, `btc_op_return.txt`, `evm_calldata.txt`,
-  `manifest.json`, `contracts/TRIDENTAnchor.sol`,
-  `proofs/PUBLISH_STATEMENT.txt`, `proofs/ots_status.json` and this file.
-  The binaries (`.png`) and the 26 KB gallery page are served from the live site
-  rather than committed here; the text artifacts above are byte-identical to
-  the files the manifest hashes.
+  Local `dist/` is served as `/publish/bundle/` because the hosting deployer
+  excludes directories named `dist` as build output. Paths written inside
+  `manifest.json` and `PUBLISH_STATEMENT.txt` still say `dist/` — those
+  describe the local layout, not the hosted copy.
+- **GitHub: pushed.** Correction to an earlier note in this file — the earlier
+  `403 Resource not accessible by integration` came from a local MCP gateway
+  token, not from the account. The bound GitHub connector does write (this
+  session created and committed to repositories with the same credentials).
+  The pack is committed under `publish/` in `pengbenhang-prog/trident-chain`,
+  branch `main`: `anchor.json`, `btc_op_return.txt`, `evm_calldata.txt`,
+  `manifest.json`, `contracts/TRIDENTAnchor.sol`, `proofs/PUBLISH_STATEMENT.txt`,
+  `proofs/ots_status.json` and this file. The 26 KB gallery page and the PNG
+  binaries are served from the live site instead of being committed.
+- **Byte caveat for the GitHub copies.** git normalises text to LF on commit, so
+  the repository copies are a few bytes shorter than the raw CRLF files that
+  `manifest.json` hashes (`anchor.json` 793 vs 808 B, `btc_op_return.txt`
+  372 vs 378 B, `evm_calldata.txt` 791 vs 798 B, `manifest.json` 1750 vs 1799 B).
+  Content is identical; only line endings differ. Run
+  `python trd_publish.py verify` against the local pack (or download from
+  `/publish/bundle/` on the host, which serves the raw bytes) — not against
+  GitHub raw, otherwise the SHA-256 comparison will fail for line endings alone.
 - **OpenTimestamps:** still `calendar_pending` with 3 calendar attestations
-  (alice / bob / finney). Re-run `python trd_ots.py upgrade` after the next
-  Bitcoin block; the `.ots` file is unchanged, so no re-timestamp is needed.
+  (finney / bob / alice), re-queried on 2026-11-29 and all three still
+  ``No Bitcoin block attestation yet``. Re-run `python trd_ots.py upgrade`
+  after the next Bitcoin block; the `.ots` file is unchanged, so no re-timestamp
+  is needed.
 
 No BTC/EVM transaction was broadcast, no contract deployed, no NFT minted.
 
