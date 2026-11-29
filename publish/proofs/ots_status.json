@@ -1,0 +1,15 @@
+{
+  "type": "trd_bitcoin_timestamp",
+  "status": "calendar_pending",
+  "statement_sha256": "8913bdf0265e1d9645c889b1f86fb10b683204413c366c91dcc1c44f57b95068",
+  "ots_bytes": 635,
+  "calendars": [
+    "https://alice.btc.calendar.opentimestamps.org",
+    "https://bob.btc.calendar.opentimestamps.org",
+    "https://finney.calendar.eternitywall.com"
+  ],
+  "meaning": "摘要已提交三家 OTS 日历；待下个 BTC 区块聚合后可 upgrade 为完整比特币证明",
+  "next": "python trd_ots.py upgrade",
+  "broadcast_of_currency": false,
+  "private_key_used": false
+}

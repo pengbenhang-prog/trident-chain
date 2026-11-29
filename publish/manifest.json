@@ -1,0 +1,51 @@
+{
+  "type": "trd_publish_manifest",
+  "schema": 1,
+  "created_at": "2026-11-29 16:48:57",
+  "source": {
+    "chain_db": "trident.db",
+    "tip_height": 31,
+    "tip_hash": "000006396062701b0f47dea0601166a29845df921fd7a92870270f60c40a9821",
+    "whitepaper_zh_sha256": "27fa20fd688217b13fe1633c4ce3ca25a7a23e2a4a0f4edbdf269fd04f7d0cad",
+    "whitepaper_en_sha256": "2e13becdd8a185439047dbeafc72e0f04218f412e14a2d01ac26d98d8cb72173"
+  },
+  "payload": "TRD1|31|000006396062701b0f47dea0601166a2|4c23355f008bc08d|45483660",
+  "files": [
+    {
+      "path": "anchor.json",
+      "sha256": "f1e72bef6b063adb20033edbc79cea143a590f8997d8baa6fe8b0cfc49d57d5f",
+      "bytes": 808
+    },
+    {
+      "path": "btc_op_return.txt",
+      "sha256": "25ff0d8d197df7b83507bc543302d9d3d52d61bcbe2c5e01078016eda47f32ee",
+      "bytes": 378
+    },
+    {
+      "path": "evm_calldata.txt",
+      "sha256": "be70e39ffe92083cd11e33082a33e01fdf0d39a40317d37a8e0f684623c497ee",
+      "bytes": 798
+    },
+    {
+      "path": "nft/metadata.json",
+      "sha256": "2988202ffc23856006f3ecb516876899750cd73591afdbe9cff454f49621e800",
+      "bytes": 1482
+    },
+    {
+      "path": "nft/collection.json",
+      "sha256": "33b2d19f6cc4362d6e6164f2ebf71b62b2e3c498edab9d6aa97a8d58a5165c35",
+      "bytes": 146
+    },
+    {
+      "path": "nft/image.png",
+      "sha256": "512373720b163c2502528f7d00860adce9873a5e17b7c175f2db6025e9af2c8c",
+      "bytes": 31328
+    },
+    {
+      "path": "contracts/TRIDENTAnchor.sol",
+      "sha256": "a526d90935688a93d698e48cb9728e572501ffa1cd8a1c4686a573ea972509a0",
+      "bytes": 2435
+    }
+  ],
+  "disclaimer": "Research artifact only. Nothing here was broadcast, minted, deployed, offered, sold or promised. No private key or funds were used."
+}

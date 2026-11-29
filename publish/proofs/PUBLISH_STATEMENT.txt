@@ -1,0 +1,43 @@
+TRIDENT PUBLIC PUBLISH STATEMENT
+================================
+Generated: 2026-11-29 08:51:31 UTC
+
+This file binds, at a single point in time, the exact bytes of the
+TRIDENT research artifacts listed below. Timestamping its SHA-256
+digest on the Bitcoin blockchain proves these artifacts existed no
+later than the Bitcoin block that commits to this digest.
+
+This is a proof of existence only. It is NOT a currency issuance,
+NOT a token offering, NOT a trade, and confers no financial rights.
+
+--- Chain state (local demonstration chain) ---
+Tip height      : 38
+Tip block hash  : 0000021a48485bb6f81a2f76c1f07858dd59fff9221e28d65bd948c26b9b5f6c
+Tip merkle root : 44d5611b389192403ddecfbe82d3a4c93b66e57695487dcceb6c7cddd67fe677
+Cumulative work : 59782420
+
+--- Anchored publish payload ---
+Payload         : TRD1|31|000006396062701b0f47dea0601166a2|4c23355f008bc08d|45483660
+Anchor root     : 68d40130351372b68d6c74f449caada116d3e3a7dceb58a40d1b16487bf3bcbb
+
+--- Artifact SHA-256 ---
+Whitepaper (ZH)     : 27fa20fd688217b13fe1633c4ce3ca25a7a23e2a4a0f4edbdf269fd04f7d0cad
+Whitepaper (EN)     : 2e13becdd8a185439047dbeafc72e0f04218f412e14a2d01ac26d98d8cb72173
+Publish manifest    : 5242e1e2c16f88aecd84e6b9df0e42e2ff4025529befba3ca047a86e18af17b0
+Anchor record       : f1e72bef6b063adb20033edbc79cea143a590f8997d8baa6fe8b0cfc49d57d5f
+BTC OP_RETURN       : 25ff0d8d197df7b83507bc543302d9d3d52d61bcbe2c5e01078016eda47f32ee
+EVM calldata        : be70e39ffe92083cd11e33082a33e01fdf0d39a40317d37a8e0f684623c497ee
+ERC-721 metadata    : 2988202ffc23856006f3ecb516876899750cd73591afdbe9cff454f49621e800
+Anchor contract     : a526d90935688a93d698e48cb9728e572501ffa1cd8a1c4686a573ea972509a0
+Logo / NFT image    : 512373720b163c2502528f7d00860adce9873a5e17b7c175f2db6025e9af2c8c
+
+--- Three independent signature families ---
+1. ECDSA secp256k1          (elliptic-curve discrete log)
+2. ML-DSA-87 FIPS 204 L5    (module-lattice LWE)
+3. WOTS+/Merkle hash sigs   (SHA-256 one-wayness only, no algebra)
+
+Verdict: all three locks must pass. No single mathematical faith.
+
+--- Verification ---
+ots verify PUBLISH_STATEMENT.txt.ots
+sha256sum PUBLISH_STATEMENT.txt   (compare with the .ots digest)

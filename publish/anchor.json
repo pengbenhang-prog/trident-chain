@@ -1,0 +1,17 @@
+{
+  "type": "trd_publish_anchor",
+  "schema": 1,
+  "created_at": "2026-11-29 16:48:57",
+  "network": "TRIDENT (local demonstration chain)",
+  "height": 31,
+  "blocks": 32,
+  "block_hash": "000006396062701b0f47dea0601166a29845df921fd7a92870270f60c40a9821",
+  "merkle_root": "4c23355f008bc08da1f92e12e5ce9471b12197d207c8f1504815d8ab26f7a0ad",
+  "cum_work": "45483660",
+  "miner": "TRD1BOTMWNCLKUA7MNIGQPLM27ROVPVEKKGOTQRWVAJU",
+  "payload_text": "TRD1|31|000006396062701b0f47dea0601166a2|4c23355f008bc08d|45483660",
+  "payload_sha256": "68d40130351372b68d6c74f449caada116d3e3a7dceb58a40d1b16487bf3bcbb",
+  "anchor_root": "68d40130351372b68d6c74f449caada116d3e3a7dceb58a40d1b16487bf3bcbb",
+  "broadcast": false,
+  "note": "Local record only. Nothing was sent to any network; no key, no funds."
+}
